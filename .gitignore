@@ -1,0 +1,5 @@
+.vercel
+.claude
+Profile.pdf
+node_modules/
+.env.local
