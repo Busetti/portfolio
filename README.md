@@ -33,5 +33,8 @@ Or connect the folder/repo at https://vercel.com/new (framework preset: **Other*
 ## Editing your content
 
 All text lives in `index.html` — update the hero, about, skills, experience,
-credentials and contact sections directly. Colors are CSS variables at the top
-of `styles.css` (`--accent`, `--bg`, etc.).
+blog, credentials and contact sections directly. Colors are CSS variables at the
+top of `styles.css` (`--accent`, `--bg`, etc.).
+
+The **Blog** section links out to recent LinkedIn posts; update the
+`urn:li:activity:...` post URLs in the `#blog` section to feature new writing.

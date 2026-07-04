@@ -31,11 +31,11 @@
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#experience">Experience</a>
+        <a href="#blog">Blog</a>
         <a href="#credentials">Credentials</a>
         <a href="#contact">Contact</a>
       </nav>
       <div class="nav-right">
-        <a href="Gurunath-Busetti-Resume.pdf" download class="btn btn-ghost btn-sm">Résumé</a>
         <a href="https://github.com/Busetti" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">GitHub</a>
         <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
           <span></span><span></span><span></span>
@@ -55,9 +55,10 @@
           enterprise systems.
         </h2>
         <p class="hero-desc reveal">
-          Java · Kotlin · Spring Boot · Microservices · Agile — 10+ years of
-          full-stack and backend engineering, designing resilient
-          micro-service architectures and shipping production software at scale.
+          Java · Kotlin · Spring Boot · Microservices · GenAI — 10+ years of
+          engineering leadership, designing resilient micro-service
+          architectures and, increasingly, building AI-powered systems with
+          Spring AI, RAG and the Model Context Protocol (MCP).
         </p>
         <div class="hero-meta reveal">
           <span>📍 Bengaluru, Karnataka, India</span>
@@ -66,7 +67,7 @@
         </div>
         <div class="hero-cta reveal">
           <a href="#contact" class="btn btn-primary">Get in touch</a>
-          <a href="Gurunath-Busetti-Resume.pdf" download class="btn btn-ghost">⬇ Download Résumé (PDF)</a>
+          <a href="#blog" class="btn btn-ghost">Read my blog</a>
           <a href="#experience" class="btn btn-ghost">View experience</a>
         </div>
         <div class="hero-stats reveal">
@@ -124,6 +125,15 @@
         <h2 class="section-title reveal">The stack I work with.</h2>
         <div class="skills-grid">
           <div class="skill-card reveal">
+            <h3>Leadership &amp; Practices</h3>
+            <div class="tags">
+              <span>Technical Leadership</span><span>System Design</span>
+              <span>Solution Architecture</span><span>Mentoring</span>
+              <span>Code Review</span><span>Agile / Scrum</span>
+              <span>Stakeholder Management</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
             <h3>Languages</h3>
             <div class="tags">
               <span>Java</span><span>Kotlin</span><span>J2EE</span>
@@ -142,7 +152,8 @@
           <div class="skill-card reveal">
             <h3>Architecture &amp; APIs</h3>
             <div class="tags">
-              <span>Microservices</span><span>RESTful APIs</span>
+              <span>Microservices</span><span>Distributed Systems</span>
+              <span>Event-Driven Architecture</span><span>RESTful APIs</span>
               <span>GraphQL</span><span>Apache Kafka</span><span>JWT</span>
             </div>
           </div>
@@ -154,10 +165,11 @@
             </div>
           </div>
           <div class="skill-card reveal">
-            <h3>AI &amp; Emerging</h3>
+            <h3>AI &amp; GenAI</h3>
             <div class="tags">
               <span>Spring AI</span><span>RAG Applications</span>
               <span>MCP Servers</span><span>LLM Integration</span>
+              <span>OpenAI</span><span>Ollama</span>
               <span>Vector Databases</span><span>Embeddings</span>
             </div>
           </div>
@@ -264,10 +276,114 @@
       </div>
     </section>
 
+    <!-- Blog -->
+    <section class="section" id="blog">
+      <div class="container">
+        <p class="section-kicker reveal">04 — Writing</p>
+        <h2 class="section-title reveal">Recent posts &amp; builds.</h2>
+        <p class="blog-intro reveal">
+          I share what I build — mostly around GenAI, Spring AI, MCP and
+          shipping fast. Here are some recent highlights from
+          <a href="https://www.linkedin.com/in/gurunathbusetti/recent-activity/all/" target="_blank" rel="noopener">my LinkedIn</a>.
+        </p>
+        <div class="blog-grid">
+          <a class="blog-card reveal" href="https://www.linkedin.com/feed/update/urn:li:activity:7478832757347885056/" target="_blank" rel="noopener">
+            <div class="blog-top">
+              <span class="blog-date">Recent</span>
+              <span class="blog-arrow">↗</span>
+            </div>
+            <h3>MCP-based Code Intelligence Platform</h3>
+            <p>
+              Built an MCP platform that indexes a codebase once and exposes it
+              through MCP tools — letting LLMs answer deep questions with up to
+              80% fewer tokens, faster troubleshooting and multi-repo support.
+            </p>
+            <div class="blog-tags">
+              <span>MCP</span><span>LLM</span><span>Spring Boot</span><span>Java</span>
+            </div>
+          </a>
+
+          <a class="blog-card reveal" href="https://www.linkedin.com/feed/update/urn:li:activity:7478352006445719552/" target="_blank" rel="noopener">
+            <div class="blog-top">
+              <span class="blog-date">Recent</span>
+              <span class="blog-arrow">↗</span>
+            </div>
+            <h3>Idea to Live Product in One Sitting</h3>
+            <p>
+              Shipped a full-stack app in a single sitting — React on Vercel,
+              Spring Boot on Render, serverless PostgreSQL on Neon. No servers,
+              no DevOps overhead. Think. Build. Ship. Repeat.
+            </p>
+            <div class="blog-tags">
+              <span>Spring Boot</span><span>React</span><span>Vercel</span><span>Neon</span>
+            </div>
+          </a>
+
+          <a class="blog-card reveal" href="https://www.linkedin.com/feed/update/urn:li:activity:7463975756105158657/" target="_blank" rel="noopener">
+            <div class="blog-top">
+              <span class="blog-date">1 month ago</span>
+              <span class="blog-arrow">↗</span>
+            </div>
+            <h3>TOON — Token-Oriented Object Notation</h3>
+            <p>
+              A Java 21 library that converts JSON into a compact, reversible
+              format to cut LLM token usage — ~27% fewer tokens with no loss of
+              structure. Great for AI &amp; MCP servers handling large payloads.
+            </p>
+            <div class="blog-tags">
+              <span>Java</span><span>LLM</span><span>Spring AI</span><span>OpenAI</span>
+            </div>
+          </a>
+
+          <a class="blog-card reveal" href="https://www.linkedin.com/feed/update/urn:li:activity:7460524335770865664/" target="_blank" rel="noopener">
+            <div class="blog-top">
+              <span class="blog-date">1 month ago</span>
+              <span class="blog-arrow">↗</span>
+            </div>
+            <h3>Dynamic MCP Tool Registration</h3>
+            <p>
+              A runtime system where business teams expose any internal REST
+              endpoint as an AI-callable tool in ~30 seconds — persistent,
+              selective per session, fully on-premise. Built on Spring AI, MCP
+              and Ollama.
+            </p>
+            <div class="blog-tags">
+              <span>Spring AI</span><span>MCP</span><span>Ollama</span><span>GenAI</span>
+            </div>
+          </a>
+
+          <a class="blog-card reveal" href="https://www.linkedin.com/feed/update/urn:li:activity:7461407414001537024/" target="_blank" rel="noopener">
+            <div class="blog-top">
+              <span class="blog-date">1 month ago</span>
+              <span class="blog-arrow">↗</span>
+            </div>
+            <h3>An AI Riddle App for My Kids</h3>
+            <p>
+              A weekend build: an AI-powered riddle app that generates puzzles,
+              checks answers and awards stars — done in minutes with React,
+              Spring Boot + Spring AI and OpenAI.
+            </p>
+            <div class="blog-tags">
+              <span>Spring AI</span><span>React</span><span>OpenAI</span>
+            </div>
+          </a>
+
+          <a class="blog-card blog-card-cta reveal" href="https://www.linkedin.com/in/gurunathbusetti/recent-activity/all/" target="_blank" rel="noopener">
+            <div class="blog-cta-inner">
+              <span class="blog-cta-icon">in</span>
+              <h3>See all posts on LinkedIn</h3>
+              <p>Follow along for more builds in GenAI, Spring &amp; MCP.</p>
+              <span class="blog-cta-link">View activity ↗</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <!-- Credentials -->
     <section class="section" id="credentials">
       <div class="container">
-        <p class="section-kicker reveal">04 — Credentials</p>
+        <p class="section-kicker reveal">05 — Credentials</p>
         <h2 class="section-title reveal">Certifications &amp; Education.</h2>
         <div class="cred-grid">
           <div class="cred-col reveal">
@@ -295,7 +411,7 @@
     <!-- Contact -->
     <section class="section contact" id="contact">
       <div class="container contact-inner">
-        <p class="section-kicker reveal">05 — Contact</p>
+        <p class="section-kicker reveal">06 — Contact</p>
         <h2 class="section-title reveal">Let's build something great.</h2>
         <p class="contact-desc reveal">
           Open to interesting engineering challenges and collaboration. The
